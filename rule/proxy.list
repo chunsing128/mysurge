@@ -13,3 +13,4 @@ DOMAIN-SUFFIX,byeapi.top
 DOMAIN,origin.modelflare.dev
 DOMAIN,api.aijws.com
 DOMAIN-SUFFIX,wzyp.cn  # 贾维斯
+URL-REGEX,https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/siri-llm/dist/SiriLLM.account.js  # siri-llm
